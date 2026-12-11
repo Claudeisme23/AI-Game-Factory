@@ -1,0 +1,38 @@
+# Keep text files normalized
+* text=auto
+
+# Unity assets that should be treated as text
+*.cs text diff
+*.shader text diff
+*.compute text diff
+*.cginc text diff
+*.hlsl text diff
+*.glsl text diff
+*.json text diff
+*.yaml text diff
+*.yml text diff
+*.md text diff
+*.asmdef text diff
+*.meta text diff
+
+# Common binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.fbx binary
+*.obj binary
+*.blend binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.mov binary
+*.ttf binary
+*.otf binary
+*.asset binary
+*.unity binary
+*.prefab binary
